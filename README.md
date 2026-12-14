@@ -4,6 +4,4 @@ Tkinter is necessary.
 To Install Tkinter 
 sudo apt install python3-tk
 
-
-
-
+It works through psutil which gives access to system utilization
