@@ -29,7 +29,7 @@ def battery_notification():
         if battery.percent >= int_max:
             send_notification("Too high", f"Battery level is at {battery.percent}%.")
             
-    # Ripete il controllo ogni 10 secondi (allineato con 'battery = ...')
+    # Repeat after 100000
     root.after(10000, battery_notification)
 
 button = tk.Button(root, text="Exit", command=root.destroy)
@@ -38,7 +38,7 @@ button.pack()
 int_min = chiedi_valore("Enter the lowest battery percentage")
 int_max = chiedi_valore("Enter the highest battery percentage")
 
-# Avvia il controllo solo se l'utente ha inserito entrambi i numeri
+# control works only if the 2 options are added
 if int_min is not None and int_max is not None:
     battery_notification()
 
